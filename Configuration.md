@@ -101,21 +101,7 @@ messages:
 - Keep the `[ServerPulse]` prefix for consistency
 - Messages will be automatically reloaded when using `/serverpulse reload`
 
-## Advanced Configuration
-
-### Security Considerations
-- Store InfluxDB in a secure environment
-- Use strong API tokens
-- Consider network segmentation if running in production
-- Regularly rotate API tokens
-
-### Performance Tuning
-- Adjust collection interval based on server load
-- Monitor plugin impact using timings
-- Consider increasing interval on busy servers
-- Balance between data granularity and performance
-
 ## Related Pages
-- [[Installation Guide](https://github.com/renvins/serverpulse/wiki/installation)](https://github.com/renvins/serverpulse/wiki/installation)
-- [[Commands and Permissions](https://github.com/renvins/serverpulse/wiki/commands)](https://github.com/renvins/serverpulse/wiki/commands)
-- [[Alert Configuration](https://github.com/renvins/serverpulse/wiki/alerts)](https://github.com/renvins/serverpulse/wiki/alerts)
+- [Installation Guide](https://github.com/renvins/serverpulse/wiki/installation)(https://github.com/renvins/serverpulse/wiki/installation)
+- [Commands and Permissions](https://github.com/renvins/serverpulse/wiki/commands)(https://github.com/renvins/serverpulse/wiki/commands)
+- [Alert Configuration](https://github.com/renvins/serverpulse/wiki/alerts)(https://github.com/renvins/serverpulse/wiki/alerts)
