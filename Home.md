@@ -4,7 +4,7 @@ Welcome to the ServerPulse Wiki! This wiki provides detailed documentation for t
 
 ## Documentation
 
-- [Installation Guide](https://github.com/renvins/serverpulse/wiki/1.-Getting-started) - Step-by-step setup instructions
+- [Getting started](https://github.com/renvins/serverpulse/wiki/1.-Getting-started) - Step-by-step setup instructions
 - [Configuration](https://github.com/renvins/serverpulse/wiki/2.-Configuration) - Detailed configuration options
 - [Commands and Permissions](https://github.com/renvins/serverpulse/wiki/3.-Commands) - Available commands and their permissions
 - [Alert System](https://github.com/renvins/serverpulse/wiki/4.-Alerts) - Setting up and customizing alerts
