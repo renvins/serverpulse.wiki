@@ -41,25 +41,6 @@ ServerPulse provides two commands to manage the plugin and check its status. All
   - Default: op
   - Recommended for: Administrators only
 
-### Permission Examples
-
-#### For LuckPerms
-```yaml
-/lp group admin permission set serverpulse.* true
-/lp group mod permission set serverpulse.status true
-```
-
-#### For config.yml (Most Permission Plugins)
-```yaml
-groups:
-  admin:
-    permissions:
-      - serverpulse.*
-  moderator:
-    permissions:
-      - serverpulse.status
-```
-
 ## Command Messages
 
 All command messages can be customized in the config.yml file:
@@ -81,9 +62,14 @@ messages:
 All commands can be executed from both in-game and console. There are no player-only commands in ServerPulse.
 
 ## Related Pages
-- installation
-- configuration
-- alerts
+- [[Installation](https://github.com/renvins/serverpulse/wiki/installation)](https://github.com/renvins/serverpulse/wiki/installation)
+- [[Configuration](https://github.com/renvins/serverpulse/wiki/configuration)](https://github.com/renvins/serverpulse/wiki/configuration)
+- [[Alert System](https://github.com/renvins/serverpulse/wiki/alerts)](https://github.com/renvins/serverpulse/wiki/alerts)
+- [[Custom Dashboards](https://github.com/renvins/serverpulse/wiki/dashboards)](https://github.com/renvins/serverpulse/wiki/dashboards)
+- [[Docker Infrastructure](https://github.com/renvins/serverpulse/wiki/docker)](https://github.com/renvins/serverpulse/wiki/docker)
+- [[Metrics Reference](https://github.com/renvins/serverpulse/wiki/metrics)](https://github.com/renvins/serverpulse/wiki/metrics)
+- [[Troubleshooting](https://github.com/renvins/serverpulse/wiki/troubleshooting)](https://github.com/renvins/serverpulse/wiki/troubleshooting)
+- [[Contributing](https://github.com/renvins/serverpulse/wiki/contributing)](https://github.com/renvins/serverpulse/wiki/contributing)
 
 ## Getting Help
 
