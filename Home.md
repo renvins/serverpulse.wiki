@@ -23,4 +23,4 @@ Need help? Here are your options:
 
 ## Contributing
 
-Want to help improve ServerPulse? Check our [Contributing Guidelines](https://github.com/renvins/serverpulse/wiki/contributing)to get started.
+Want to help improve ServerPulse? Check our [Contributing Guidelines](https://github.com/renvins/serverpulse/wiki/contributing) to get started.
