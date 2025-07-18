@@ -10,7 +10,6 @@ Welcome to the ServerPulse Wiki! This wiki provides detailed documentation for t
 - [Alert System](https://github.com/renvins/serverpulse/wiki/4.-Alerts) - Setting up and customizing alerts
 - [Developer API](https://github.com/renvins/serverpulse/wiki/5.-Developer-API) - Integrating with ServerPulse
 - [Custom Dashboards](https://github.com/renvins/serverpulse/wiki/6.-Custom-Dashboards) - Creating and customizing Grafana dashboards
-- [Contributing guidelines](https://github.com/renvins/serverpulse/wiki/7.-Contributing-guidelines) - Guidelines to contribute the project
 
 ## Support and Community
 
