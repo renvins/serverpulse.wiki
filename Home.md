@@ -18,8 +18,6 @@ Explore the sections below to learn how to get the most out of ServerPulse.
     -   *How to set up and customize alerts for Discord and Telegram.*
 -   **[5. Developer API](https://github.com/renvins/serverpulse/wiki/5.-Developer-API)**
     -   *Information for developers on how to integrate their own plugins with ServerPulse.*
--   **[6. Custom Dashboards](https://github.com/renvins/serverpulse/wiki/6.-Custom-Dashboards)**
-    -   *How to create and customize your own dashboards in Grafana.*
 
 ## 🤝 Contributing
 
